@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+}
+#form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+#messageInput {
+    flex: 1;
+    padding: 8px;
+}
+#sendBtn {
+    padding: 8px 16px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+#sendBtn:hover {
+    background: #45a049;
+}
+.message {
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.message small {
+    color: gray;
+}
